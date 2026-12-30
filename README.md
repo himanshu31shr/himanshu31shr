@@ -1,7 +1,8 @@
 <pre>
 <b>himanshu@github:~$</b> whoami
 Himanshu Shrivastava | Senior Software Engineer
-Distributed systems and agentic AI on Node.js, TypeScript and AWS.
+Distributed systems and agentic AI
+Node.js, Python, TypeScript and AWS
 
 I build backend systems that stay reliable as they grow.
 After scaling a fintech platform to 1M+ users, I now bring
@@ -31,7 +32,17 @@ Tested with Vitest and MSW, released to npm with provenance.
 - Migrate in small steps behind feature flags.
 - Add observability before splitting a system.
 - Give agents written context, tight scope and human review.
-  <a href="https://himanshu31shr.github.io/portfolio/blog/5-questions-before-merging-agent-prs/">how-i-review-agent-prs.md</a>  <a href="https://himanshu31shr.github.io/portfolio/blog/stop-feeding-your-llm-raw-command-output-how-rtk-cuts-tool/">trimming-agent-context.md</a>
+
+<b>himanshu@github:~$</b> tree blog/
+blog/
+├── systems/
+│   ├── <a href="https://himanshu31shr.github.io/portfolio/blog/how-we-stopped-node-js-container-oom-crashes-under-heavy-loa/">Fixing out-of-memory crashes in Node.js microservices</a>
+│   ├── <a href="https://himanshu31shr.github.io/portfolio/blog/3-layer-observability-stack/">The three-layer observability stack that cut MTTR by 30%</a>
+│   └── <a href="https://himanshu31shr.github.io/portfolio/blog/how-i-write-a-design-doc-in-2-hours-not-2-weeks/">How I write a system design doc in two hours</a>
+└── agents/
+    ├── <a href="https://himanshu31shr.github.io/portfolio/blog/implementing-automated-pr-generation/">Building an AI agent that opens pull requests</a>
+    ├── <a href="https://himanshu31shr.github.io/portfolio/blog/5-questions-before-merging-agent-prs/">Five questions I ask before merging an agent PR</a>
+    └── <a href="https://himanshu31shr.github.io/portfolio/blog/stop-feeding-your-llm-raw-command-output-how-rtk-cuts-tool/">Cutting agent token use by filtering tool output</a>
 
 <b>himanshu@github:~$</b> ls stack/
 backend   TypeScript  Node.js  Python  PostgreSQL  Redis  RabbitMQ
