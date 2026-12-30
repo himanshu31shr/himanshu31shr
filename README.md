@@ -20,15 +20,6 @@ more than six hours a week.
 These days I'm most interested in where those two meet: making
 AI agents dependable enough to trust in production.
 
-<b>himanshu@github:~$</b> ls projects/
-<a href="https://github.com/himanshu31shr/linkedin-mcp-server">linkedin-mcp-server</a>
-  Lets AI agents work with LinkedIn through 20 tools. It's on
-  <a href="https://www.npmjs.com/package/@himanshu31shr/linkedin-mcp-server">npm</a>, and I wrote up <a href="https://himanshu31shr.github.io/portfolio/case-studies/linkedin-mcp-server/">how I designed and tested it</a>.
-
-<a href="https://himanshu31shr.github.io/portfolio/case-studies/credit-ops-automation/">credit-ops</a>
-  A workflow engine that acts on credit reports automatically.
-  Moving that work onto queues cut system load in half.
-
 <b>himanshu@github:~$</b> tree blog/
 A few things I've written about along the way.
 
