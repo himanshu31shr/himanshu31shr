@@ -1,8 +1,9 @@
 <pre>
 <b>himanshu@github:~$</b> whoami
 Hi, I'm Himanshu, a senior software engineer. I work mostly in
-Node.js, Python and TypeScript, and I like figuring out how to
-keep systems running well as more people depend on them.
+Node.js, Python and TypeScript. I enjoy building event-driven
+systems and figuring out how to keep them running well as more
+people depend on them.
 
 <b>himanshu@github:~$</b> cat story.txt
 I co-founded ByajBook, a lending platform that grew to over a
@@ -34,7 +35,8 @@ blog/
     └── <a href="https://himanshu31shr.github.io/portfolio/blog/stop-feeding-your-llm-raw-command-output-how-rtk-cuts-tool/">Keeping noisy command output out of an agent's context</a>
 
 <b>himanshu@github:~$</b> ls stack/
-backend   Node.js  Python  TypeScript  PostgreSQL  Redis  RabbitMQ
+backend   Node.js  Python  TypeScript  PostgreSQL  Redis
+events    Kafka  AWS SQS  RabbitMQ
 cloud     AWS  Docker  Terraform  GitHub Actions  New Relic
 ai        Claude Code  Claude API  MCP  RAG  Cursor
 frontend  React  Next.js
